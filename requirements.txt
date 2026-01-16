@@ -25,5 +25,4 @@ schedule==1.2.2
 # Progress bars (CLI)
 tqdm==4.67.1
 
-# Production ASGI server
-gunicorn==23.0.0
+# Note: Using uvicorn directly on free tier (gunicorn optional for paid)
