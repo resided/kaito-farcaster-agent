@@ -1,0 +1,29 @@
+# Kaito Farcaster Agent - Production Dependencies
+# Python 3.10+
+
+# FastAPI & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# HTTP Client
+httpx==0.28.1
+
+# OpenAI
+openai==2.15.0
+
+# Data Validation
+pydantic==2.12.5
+pydantic-settings==2.7.1
+
+# Environment & Config
+python-dotenv==1.2.1
+
+# Scheduling (for CLI mode)
+schedule==1.2.2
+
+# Progress bars (CLI)
+tqdm==4.67.1
+
+# Production ASGI server
+gunicorn==23.0.0
